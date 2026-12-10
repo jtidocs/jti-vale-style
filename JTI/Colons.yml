@@ -9,9 +9,11 @@ tokens:
 exceptions:
   - Auth0
   - Axon
+  - Bail
   - Bates
-  - Criminal
   - CSV
+  - Cash
+  - Criminal
   - Entra
   - Google
   - ID
@@ -19,16 +21,18 @@ exceptions:
   - JDA
   - JTI
   - Junior
-  - Microsoft
   - MIME
+  - Microsoft
   - Mr
   - Okta
   - PDF
+  - Pay
   - Portable
+  - RTF
   - Race
   - Rich
-  - RTF
   - SASL
+  - Till
   - Title
   - Windows
   - XML
