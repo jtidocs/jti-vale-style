@@ -67,6 +67,9 @@ exceptions:
   - Facility Safety Checks
   - File Manager
   - "Financial: Bail"
+  - "Financial: Cash Receipt"
+  - "Financial: Pay Plan"
+  - "Financial: Till"
   - Folder
   - FormTool
   - GET
@@ -90,6 +93,7 @@ exceptions:
   - JDA
   - JTI
   - JTI Notification Service
+  - Judge Notes
   - Java
   - JudgeView
   - Kubernetes
@@ -135,6 +139,7 @@ exceptions:
   - Race-blind
   - Race-blind Charges
   - Race-blind Charging
+  - Risk Assessment
   - RTF
   - S3
   - Screen Builder
