@@ -1,0 +1,34 @@
+extends: capitalization
+message: "'%s' should use sentence-style capitalization."
+link: "https://developers.google.com/style/tables#column-heads"
+level: warning
+scope: table.header
+match: $sentence
+exceptions:
+  - Azure
+  - CLI
+  - Cosmos
+  - Docker
+  - EFM
+  - Emmet
+  - JDA
+  - JSON
+  - Kubernetes
+  - Linux
+  - Marketplace
+  - MongoDB
+  - REPL
+  - Studio
+  - TypeScript
+  - URLs
+  - VS
+  - Visual
+  - Windows
+  - eCourt
+  - eDefender
+  - ePay-it
+  - eProsecutor
+  - eProsecutor Online
+  - eSupervision
+  - gRPC
+  - macOS
